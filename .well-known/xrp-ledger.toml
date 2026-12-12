@@ -1,0 +1,10 @@
+[[ISSUERS]]
+address = "rn3wMkrYB7Uce2WFUybm435jYYUPRnvmbL"
+name = "COLE"
+
+[[TOKENS]]
+issuer = "rn3wMkrYB7Uce2WFUybm435jYYUPRnvmbL"
+currency = "COLE"
+display_name = "COLE"
+desc = "Cole on XRP"
+icon = "https://coletoken.github.io/cole.png"
